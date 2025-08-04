@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: grey;
+}
+
+.up {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  border: 8px solid #444;
+  background: grey;
+}
+
+.head {
+  width: 100%;
+  background-color: goldenrod;
+  text-align: center;
+  padding: 15px 0;
+}
+
+.title {
+  color: white;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  width:100%;
+  margin:0px;
+  padding:10px;
+  gap:10px
+  /* margin-bottom: 10px; */
+  background-color:white;
+}
+
+.nav button{
+    flex:1;
+  padding: 10px;
+  margin:0px;
+  font-weight: bold;
+  border: 2px solid gray;
+  background: white;
+  cursor: pointer;
+  text-align: center;
+  gap: 20px;
+}
+
+.main {
+  width: 100%;
+  padding: 20px 0;
+  height: auto;
+  display:flex;
+  justify-content: ;
+
+
+}
+
+.box {
+   display: flex; 
+  flex-direction: row;
+  gap: 20px;
+  width:900px;
+  margin-right:200px;
+  object-fit: cover;
+
+
+}
+
+.button {
+   flex: 1; 
+  background: #fff;
+  padding: 10px;
+  border: 1px solid #aaa;
+   display: flex; 
+  flex-direction: column;
+  justify-content: space-between;
+  height: 600px;
+  padding:15px; 
+  
+}
+
+.img {
+  width: 100%;
+  height: 600px;
+  margin-bottom: 10px;
+  object-fit:cover;
+  gap:50px;
+  width:900px;
+  height:900px;
+ 
+}
+img .tiger{
+  width:100%;
+  padding:60px;
+
+}
+.text {
+  text-align: center;
+  flex-grow: 1;
+  margin-bottom: 10px;
+}
+
+.down{
+  display:flex;
+  padding: 8px 10px;
+  background: grey;
+  /* border: 1px solid #ffdddd; */
+  cursor: pointer;
+  text-align: center;
+  gap:10px;
+  margin: 10px;
+}
+
+.foot {
+  background: goldenrod;
+  color:white;
+  /* border: 2px solid black; */
+  width: 100%;
+  height:100%;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+  margin:10px;
+
+}
+.button1{
+  padding: 10px;
+  background-color: white;
+}
+
+.button2{
+  padding: 10px;
+  background-color: white;
+}
+.button3{
+  padding: 10px;
+  background-color: white;
+}
+
+
+.foot {
+  display:flex;
+  font-size: 14px;
+}
